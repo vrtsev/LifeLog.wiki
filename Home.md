@@ -18,4 +18,5 @@ Wall
 1. Repository preparation
 2. Installing project dependencies
 
-3. Deployment
+3. Deployment service preparation
+4. Deployment
