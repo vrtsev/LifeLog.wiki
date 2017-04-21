@@ -15,6 +15,7 @@ Wall
 4. Models schema
 
 ## Development scenario
+0. Preparation Views for desktop & mobile
 1. Repository preparation
 2. Installing project dependencies
 
