@@ -17,11 +17,11 @@ Planning
 in progress..
 
 ## Technical details
-1. Tech. stack
-2. DB schema
-3. Routes
-3. Controllers
-4. Models
+Tech. stack  
+[DB schema](https://github.com/vrtsev/LifeLog/wiki/DB-scheme)  
+Routes  
+Controllers  
+Models  
 
 ## Development scenario
 **Development start**
