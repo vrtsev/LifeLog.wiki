@@ -37,6 +37,6 @@ Models
 5. Rubocop
 6. RSpec & Cucumber tests -> Success
 
-*Development Finish*
+**Development Finish**
 1. Deployment service preparation
 2. Deployment
