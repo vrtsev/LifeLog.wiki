@@ -1,5 +1,3 @@
-# LifeLog database scheme
-
 ## table 'posts'
 title:string  
 content:body  
