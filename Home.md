@@ -8,10 +8,10 @@
 [Planning](https://github.com/vrtsev/LifeLog/wiki/Block::Planning)  
 
 ## Specs and test scenarios
-Wall
-Diary
-Goals
-Planning
+Wall  
+Diary  
+Goals  
+Planning  
 
 ## View functions requirements
 in progress..
@@ -38,5 +38,5 @@ in progress..
 6. RSpec & Cucumber tests -> Success
 
 *Development Finish*
-3. Deployment service preparation
-4. Deployment
+1. Deployment service preparation
+2. Deployment
