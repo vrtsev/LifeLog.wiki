@@ -1,21 +1,42 @@
 ## General
-1. [Project initiation](https://github.com/vrtsev/LifeLog/wiki/Project-initiation)
-2. [Site conception description](https://github.com/vrtsev/LifeLog/wiki/Site-conception-description)
-- [Wall block](https://github.com/vrtsev/LifeLog/wiki/Block::Wall)
+[Technical Specification](https://github.com/vrtsev/LifeLog/wiki/Technical-Specification)
+
+## Site Blocks
+[Wall](https://github.com/vrtsev/LifeLog/wiki/Block::Wall)  
+[Diary](https://github.com/vrtsev/LifeLog/wiki/Block::Diary)  
+[Goals](https://github.com/vrtsev/LifeLog/wiki/Block::Goals)  
+[Planning](https://github.com/vrtsev/LifeLog/wiki/Block::Planning)  
 
 ## Specs and test scenarios
 Wall
+Diary
+Goals
+Planning
+
+## View functions requirements
+in progress..
 
 ## Technical details
-1. Technologies
+1. Tech. stack
 2. DB schema
-3. Controllers schema
-4. Models schema
+3. Routes
+3. Controllers
+4. Models
 
 ## Development scenario
-0. Preparation Views for desktop & mobile
-1. Repository preparation
-2. Installing project dependencies
+**Development start**
+1. Preparation Views for desktop & mobile
+2. Repository preparation
+3. Installing project dependencies
 
+**Feature block development**
+1. RSpec & Cucumber tests -> Fail
+2. Scaffold
+3. Views integration
+4. Internationalization
+5. Rubocop
+6. RSpec & Cucumber tests -> Success
+
+*Development Finish*
 3. Deployment service preparation
 4. Deployment
