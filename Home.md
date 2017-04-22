@@ -17,7 +17,7 @@ Planning
 in progress..
 
 ## Technical details
-Tech. stack  
+[Tech. stack](https://github.com/vrtsev/LifeLog/wiki/Tech.-stack)  
 [DB schema](https://github.com/vrtsev/LifeLog/wiki/DB-scheme)  
 Routes  
 Controllers  
