@@ -1,5 +1,3 @@
-# Welcome to LifeLog wiki
-
 ## General
 1. [Project initiation](https://github.com/vrtsev/LifeLog/wiki/Project-initiation)
 2. [Site conception description](https://github.com/vrtsev/LifeLog/wiki/Site-conception-description)
