@@ -24,6 +24,12 @@ Controllers
 Models  
 
 ## Development scenario
+Wall  
+Diary  
+Goals  
+Planning  
+
+
 **Development start**
 1. Preparation Views for desktop & mobile
 2. Repository preparation
