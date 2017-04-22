@@ -1,3 +1,15 @@
-# Схема таблиц базы данных
+# LifeLog database scheme
 
-## table 'Posts'
+## table 'posts'
+title:string  
+content:body  
+?tags:string
+
+## table 'pinned_posts'
+user_id:integer
+
+## table 'users'
+name:string  
+status:string  
+photo:string  
+
