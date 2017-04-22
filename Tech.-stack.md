@@ -8,3 +8,9 @@ MySQL
 
 **Debugging technologies:**
 - Pry REPL
+
+**Libraries:**
+- ancestry
+
+**View tools:**
+- Bootstrap
