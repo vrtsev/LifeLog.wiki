@@ -5,7 +5,7 @@
 2. [Site conception description](https://github.com/vrtsev/LifeLog/wiki/Site-conception-description)
 - [Wall block](https://github.com/vrtsev/LifeLog/wiki/Block::Wall)
 
-## Specification
+## Specs and test scenarios
 Wall
 
 ## Technical details
