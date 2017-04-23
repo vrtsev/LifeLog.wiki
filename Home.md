@@ -19,7 +19,7 @@ in progress..
 ## Technical details
 [Tech. stack](https://github.com/vrtsev/LifeLog/wiki/Tech.-stack)  
 [DB schema](https://github.com/vrtsev/LifeLog/wiki/DB-scheme)  
-Routes  
+[Routes](https://github.com/vrtsev/LifeLog/wiki/Routes)   
 Controllers  
 Models  
 
