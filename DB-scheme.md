@@ -18,7 +18,7 @@ user_id:integer
 ## table 'category_posts'
 title:string  
 description:text  
-color:integer # enum in rails  
+color:integer, default: 0 # enum in rails  
 user_id:integer  
 
 ***
