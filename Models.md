@@ -12,10 +12,10 @@ validates :title, :content, presence: true
 ## BlogCategory
 belongs_to :user  
 has_many :posts  
-has_many :sub_categories, class_name: 'BlogCategory' # ancestry
-
-validates :title, presence: true, length: { in: 1..25 }
-validates :description, presence: true, length: { in: 1..220 }
+has_many :sub_categories, class_name: 'BlogCategory' # ancestry  
+  
+validates :title, presence: true, length: { in: 1..25 }  
+validates :description, presence: true, length: { in: 1..220 }  
 
 ## BlogComment
 belongs_to :user  
