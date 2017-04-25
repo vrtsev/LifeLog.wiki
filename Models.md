@@ -1,7 +1,17 @@
+## Tag
+has_many :taggigns
+has_many :blog_posts, thorough: :taggings
+
+## Tagging
+belongs_to :blog_post  
+beongs_to :tag 
+
+***
 ## BlogPost
 belongs_to :user  
 belongs_to :category, optional:true  
   
+has_many :tags
 has_many :photos  
 has_many :files  
 has_many :text_blocks  
