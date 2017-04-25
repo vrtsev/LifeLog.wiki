@@ -15,11 +15,18 @@ commenting:boolean, default: true # включение\отключение ко
 category_id:integer  
 user_id:integer  
 
-## table 'category_posts'
+## table 'blog_categories'
 title:string  
 description:text  
 color:integer, default: 0 # enum in rails  
 user_id:integer  
+
+## table 'blog_comments'
+user_id:integer
+pots_id:integer
+content:text
+
+## table ''
 
 ***
 
