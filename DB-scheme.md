@@ -4,6 +4,13 @@ status:string
 photo:string  
 subscription:boolean  # Отключение\включение того, чтобы на твои обновления подписывались
 
+## table 'tags'
+name:string  
+
+## table 'taggings'
+post_id:integer  
+tag_id:integer  
+
 ***
 ## table 'blog_posts'
 title:string    
