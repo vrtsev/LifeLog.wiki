@@ -11,6 +11,8 @@ MySQL
 
 **Libraries:**
 - ancestry
+- ahoy_matey
 
 **View tools:**
 - Bootstrap
+- haml
