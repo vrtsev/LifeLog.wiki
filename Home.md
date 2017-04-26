@@ -21,7 +21,7 @@ in progress..
 [DB schema](https://github.com/vrtsev/LifeLog/wiki/DB-scheme)  
 [Routes](https://github.com/vrtsev/LifeLog/wiki/Routes)   
 Controllers  
-Models  
+[Models](https://github.com/vrtsev/LifeLog/wiki/Models)    
 
 ## Development scenario
 Wall  
