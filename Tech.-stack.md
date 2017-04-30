@@ -12,6 +12,7 @@ MySQL
 **Libraries:**
 - ancestry
 - ahoy_matey
+- carrierwave
 
 **View tools:**
 - Bootstrap
