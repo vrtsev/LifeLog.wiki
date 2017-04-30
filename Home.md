@@ -1,20 +1,12 @@
 ## General
 [Technical Specification](https://github.com/vrtsev/LifeLog/wiki/Technical-Specification)
+[Development steps](https://github.com/vrtsev/LifeLog/wiki/Development-steps)
 
-## Site Blocks
-[Wall](https://github.com/vrtsev/LifeLog/wiki/Block::Wall)  
+## Site sections description
+[Blog](https://github.com/vrtsev/LifeLog/wiki/Section::Blog)  
 [Diary](https://github.com/vrtsev/LifeLog/wiki/Block::Diary)  
 [Goals](https://github.com/vrtsev/LifeLog/wiki/Block::Goals)  
 [Planning](https://github.com/vrtsev/LifeLog/wiki/Block::Planning)  
-
-## Specs and test scenarios
-Wall  
-Diary  
-Goals  
-Planning  
-
-## View functions requirements
-in progress..
 
 ## Technical details
 [Tech. stack](https://github.com/vrtsev/LifeLog/wiki/Tech.-stack)  
@@ -22,13 +14,6 @@ in progress..
 [Routes](https://github.com/vrtsev/LifeLog/wiki/Routes)   
 Controllers  
 [Models](https://github.com/vrtsev/LifeLog/wiki/Models)    
-
-## Development scenario
-Wall  
-Diary  
-Goals  
-Planning  
-
 
 **Development start**
 1. Preparation Views for desktop & mobile
