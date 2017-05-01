@@ -7,13 +7,13 @@
 [Blog](https://github.com/vrtsev/LifeLog/wiki/Section::Blog)  
 
 ### Diary
-[Diary](https://github.com/vrtsev/LifeLog/wiki/Block::Diary)  
+[Diary](https://github.com/vrtsev/LifeLog/wiki/Section::Diary)  
 
 ### Goals
-[Goals](https://github.com/vrtsev/LifeLog/wiki/Block::Goals)  
+[Goals](https://github.com/vrtsev/LifeLog/wiki/Section::Goals)  
 
 ### Planning
-[Planning](https://github.com/vrtsev/LifeLog/wiki/Block::Planning)  
+[Planning](https://github.com/vrtsev/LifeLog/wiki/Section::Planning)  
 
 ## Technical details
 [Tech. stack](https://github.com/vrtsev/LifeLog/wiki/Tech.-stack)  
